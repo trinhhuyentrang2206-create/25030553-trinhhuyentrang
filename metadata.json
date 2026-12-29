@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio Kỹ thuật số",
+  "description": "Trang Portfolio cá nhân môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo, hỗ trợ chèn ảnh giới thiệu, quản lý 6 bài tập và xem PDF trực tiếp khi tải lên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
